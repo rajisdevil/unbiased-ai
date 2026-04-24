@@ -36,7 +36,7 @@ function App() {
         const biasTerms = ['Jane Doe', 'jane.doe@email.com', '555-0123', 'New York, NY', 'female', 'Harvard University', 'Female'];
         const skillTerms = ['JavaScript', 'TypeScript', 'React', 'Node.js', 'Python', 'AWS', 'Docker', 'React components', 'caching techniques', 'Computer Science'];
 
-        let nodes: React.ReactNode[] = [processedLine];
+        let nodes: any[] = [processedLine];
 
         // Highlight skills
         skillTerms.forEach(skill => {
